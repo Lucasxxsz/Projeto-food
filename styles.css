@@ -16,7 +16,7 @@
 body {
         font-family: Arial, Helvetica, sans-serif;
         line-height: 1.6;
-        color: #333
+        color: #333;
 }
 
 a {
@@ -57,7 +57,7 @@ html {
 .btn-outline {
         background: transparent;
         border: 2px solid var(--primary);
-        color: var(--primary)
+        color: var(--primary);
 }
 
 .btn-outline:hover {
@@ -165,12 +165,12 @@ header nav a:hover {
         text-align: center;
 }
 
-cardapio h2 {
+.cardapio h2 {
         font-size: 36px;
         margin-bottom: 10px;
 }
 
-cardapio p {
+.cardapio p {
         color: var(--gray);
         margin-bottom: 50px;
 }
